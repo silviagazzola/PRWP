@@ -4,12 +4,12 @@
 
 1. OVERVIEW
 -----------
-This repository contains the some of the codes associated with the paper:
+This repository contains some of the codes associated with the paper:
 
     Ali Gholami, Silvia Gazzola and Toktam Zand
     "Adaptive and Efficient Residual Whiteness Principle 
-     via Alternating Direction Method of Multipliers 
-     and Proximal Mappings"
+    via Alternating Direction Method of Multipliers 
+    and Proximal Mappings"
     SIAM J. IMAGING SCIENCES, 2026 
 
 The codes implement the proximal operator for the L_2^2/L_1^2 functional,
